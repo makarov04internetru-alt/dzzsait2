@@ -1,0 +1,81 @@
+@import url('fonts/main_font.css');
+
+* {
+    margin: 0;
+    font-family: 'StratosSkyeng', sans-serif;
+}
+
+.content {
+    background-image: url('images/background.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    position: relative;
+}
+
+
+.center {
+    padding-left: calc(50% - 500px);
+    padding-right: calc(50% - 500px);
+}
+
+
+h1 {
+    font-size: 48px;
+    padding: 128px 0 20px;
+}
+
+h2 {
+    font-size: 24px;
+    text-align: left;
+    padding: 20px 0;
+}
+
+
+p {
+    font-size: 22px;
+    padding: 10px 0;
+}
+
+ul, ol {
+    padding-left: 40px;
+    margin: 20px 0;
+}
+
+li {
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+img {
+    border-radius: 12px;
+    margin: 16px 0;
+    max-width: 100%;
+}
+
+.meme {
+    width: 45%;
+    border-radius: 12px;
+    margin: 16px 2%;
+}
+
+a.prev, a.next {
+    display: block;
+    background-color: #894AFF;
+    color: white;
+    padding: 11px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 38px;
+    position: absolute;
+    top: 50px;
+}
+
+a.prev {
+    left: 20px;
+}
+
+a.next {
+    right: 20px;
+}
